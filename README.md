@@ -34,6 +34,11 @@ Example packages to install on Ubuntu:
     sudo apt install meson ninja-build libnl-3-dev libnl-genl-3-dev \
     libncursesw5-dev libtracefs-dev libtraceevent-dev gettext pkg-config
 
+Example packages to install on openSUSE:
+
+    sudo zypper install meson ninja libnl3-devel ncurses-devel \
+    libtracefs-devel libtraceevent-devel gettext-tools pkg-config
+
 
 ## Building PowerTOP
 
